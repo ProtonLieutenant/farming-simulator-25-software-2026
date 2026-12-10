@@ -1,0 +1,8 @@
+# rjg5-7d5af7
+bin/
+vendor/
+Thumbs.db
+*.luac
+*.exe
+*.log
+# 7b3j-5a17
