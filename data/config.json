@@ -1,0 +1,15 @@
+{
+  "build": "rjg5-7d5af7",
+  "stack": [
+    "lua",
+    "go",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 599,
+  "rev": "mask-238e"
+}
